@@ -77,7 +77,6 @@ maka hasilnya seperti ini;
 
 ![image](https://user-images.githubusercontent.com/62321290/88674492-1203a000-d114-11ea-880e-abb6840f9d1b.png)
 ![image](https://user-images.githubusercontent.com/62321290/88674829-7d4d7200-d114-11ea-9d3d-bb65e0e1a461.png)
-![image](https://user-images.githubusercontent.com/62321290/88674829-7d4d7200-d114-11ea-9d3d-bb65e0e1a461.png)
 ![image](https://user-images.githubusercontent.com/62321290/88674989-a7069900-d114-11ea-888f-e58ed6a0a310.png)
 ![image](https://user-images.githubusercontent.com/62321290/88675046-b8e83c00-d114-11ea-96c5-43eb366761ba.png)
 
