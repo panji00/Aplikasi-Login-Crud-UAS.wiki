@@ -24,3 +24,8 @@ Kemudian buat folder material di dalam folder app, lalu di folder material terse
 ![image](https://user-images.githubusercontent.com/62321290/88670138-e8944580-d10e-11ea-98c6-b61a5e4df4ed.png)
 ![image](https://user-images.githubusercontent.com/62321290/88670260-0792d780-d10f-11ea-86bf-51c3ebcb1b91.png)
 
+Kemudian buka app.module.ts dan tambahkan module material desain yang sudah kita buat.
+
+![image](https://user-images.githubusercontent.com/62321290/88670438-43c63800-d10f-11ea-8d5c-eeec50db20dc.png)
+
+
