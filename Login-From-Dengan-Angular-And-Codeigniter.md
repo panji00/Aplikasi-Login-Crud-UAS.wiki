@@ -11,7 +11,16 @@ ng add material design
 ng g c login
 
 maka hasil pada projek yg kita sebagai berikut;
+
 ![image](https://user-images.githubusercontent.com/62321290/88669160-bdf5bd00-d10d-11ea-97da-9e9bb7dd950a.png)
+
 Dan Membuat buku alamat (ng g c buku-alamat) dan membuat module buku alamat (ng g module buku-alamat)
 sebagai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/88669479-22b11780-d10e-11ea-939a-1581cfa38f90.png)
+
+Kemudian buat folder material di dalam folder app, lalu di folder material tersebut kita buat sebuah file dengan nama material.ts untuk memasukkan beberapa komponen material angular, sesuaikan menjadi seperti ini.
+
+![image](https://user-images.githubusercontent.com/62321290/88670138-e8944580-d10e-11ea-98c6-b61a5e4df4ed.png)
+![image](https://user-images.githubusercontent.com/62321290/88670260-0792d780-d10f-11ea-86bf-51c3ebcb1b91.png)
 
