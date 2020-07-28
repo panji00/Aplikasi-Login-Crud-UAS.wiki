@@ -67,3 +67,8 @@ pada alamat.component.ts tambahkan kode berikut.
 
 ![image](https://user-images.githubusercontent.com/62321290/88674103-9ace0c00-d113-11ea-8c0e-69feffdb3619.png)
 
+maka hasilnya ketika diklik login seperti ini;
+
+![image](https://user-images.githubusercontent.com/62321290/88674361-ec769680-d113-11ea-8b5c-db29d8342da9.png)
+![image](https://user-images.githubusercontent.com/62321290/88674492-1203a000-d114-11ea-880e-abb6840f9d1b.png)
+
