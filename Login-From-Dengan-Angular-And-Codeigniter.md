@@ -45,3 +45,15 @@ Pertama buka app.component.html hapus semua kode yang ada kemudian tambahkan seb
 Lanjut ke file login.component.html kita akan membuat tampilan form login sederhana, kodenya adalah berikut.
 
 ![image](https://user-images.githubusercontent.com/62321290/88671416-7a508280-d110-11ea-80c2-8fe46719418a.png)
+
+Jangan lupa tambahkan css pada login.component.css dengan kode css berikut.
+
+![image](https://user-images.githubusercontent.com/62321290/88671995-24c8a580-d111-11ea-87e1-39623bde1bab.png)
+
+Selanjutnya buka file login.component.ts tambahkan kodenya sebagai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/88672217-68231400-d111-11ea-8cc3-00592f83a01e.png)
+
+Lalu buka browser kemudian akses http://localhost:4200/
+
+![image](https://user-images.githubusercontent.com/62321290/88672830-1f1f8f80-d112-11ea-9d60-3e02d5887edd.png)
