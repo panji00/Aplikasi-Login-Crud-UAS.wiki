@@ -28,4 +28,20 @@ Kemudian buka app.module.ts dan tambahkan module material desain yang sudah kita
 
 ![image](https://user-images.githubusercontent.com/62321290/88670438-43c63800-d10f-11ea-8d5c-eeec50db20dc.png)
 
+2. Mengatur routing
 
+Untuk memudahkan navigasi antar halaman maka kita perlu untuk mengatur routingnya.
+Buka app-routing.module.ts kemudian import LoginComponent dan TodoComponent lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
+
+![image](https://user-images.githubusercontent.com/62321290/88671028-001ffe00-d110-11ea-8a71-47a6e3c3f4c5.png)
+
+3. Membuat desain UI halaman utama
+
+Nah, dibagian ini saya akan membuat desain tampilan untuk halaman utama, login, dan juga buku-alamat
+Pertama buka app.component.html hapus semua kode yang ada kemudian tambahkan sebuah toolbar.
+
+![image](https://user-images.githubusercontent.com/62321290/88671310-5a20c380-d110-11ea-86b9-e2b99c451e79.png)
+
+Lanjut ke file login.component.html kita akan membuat tampilan form login sederhana, kodenya adalah berikut.
+
+![image](https://user-images.githubusercontent.com/62321290/88671416-7a508280-d110-11ea-80c2-8fe46719418a.png)
