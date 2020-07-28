@@ -57,3 +57,13 @@ Selanjutnya buka file login.component.ts tambahkan kodenya sebagai berikut;
 Lalu buka browser kemudian akses http://localhost:4200/
 
 ![image](https://user-images.githubusercontent.com/62321290/88672830-1f1f8f80-d112-11ea-9d60-3e02d5887edd.png)
+
+Kemudian kita lanjut mengatur tampilan halaman alamat, buka alamat.component.html kemudian tambahkan kode html berikut.
+
+![image](https://user-images.githubusercontent.com/62321290/88673633-0bc0f400-d113-11ea-9d54-9238e38bbb06.png)
+![image](https://user-images.githubusercontent.com/62321290/88673836-43c83700-d113-11ea-92cd-9344e5185124.png)
+
+pada alamat.component.ts tambahkan kode berikut.
+
+![image](https://user-images.githubusercontent.com/62321290/88674103-9ace0c00-d113-11ea-8c0e-69feffdb3619.png)
+
