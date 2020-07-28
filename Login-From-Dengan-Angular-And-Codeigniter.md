@@ -31,7 +31,7 @@ Kemudian buka app.module.ts dan tambahkan module material desain yang sudah kita
 2. Mengatur routing
 
 Untuk memudahkan navigasi antar halaman maka kita perlu untuk mengatur routingnya.
-Buka app-routing.module.ts kemudian import LoginComponent dan TodoComponent lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
+Buka app-routing.module.ts kemudian import LoginComponent dan alamatComponent lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini.
 
 ![image](https://user-images.githubusercontent.com/62321290/88671028-001ffe00-d110-11ea-8a71-47a6e3c3f4c5.png)
 
